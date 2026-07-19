@@ -61,6 +61,8 @@ media: "/images/services/digital-design.jpg",
       title: "Networking & IT",
       subtitle: "Infrastructure & Security",
       icon: Network,
+      mediaType: "image",
+media: "/images/services/networking-solutions.jpg",
       
       gradient: "from-emerald-400 to-cyan-500",
       description: "Architecting logical network topologies, managing secure subnet division models, and configuring stateful routing/switching environments using CCNA standards.",
